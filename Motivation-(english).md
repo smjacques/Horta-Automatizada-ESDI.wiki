@@ -3,9 +3,9 @@
 
 To build an automated watering system based on the open and free knowledge, civil participation and autonomy is a challenging process when the focus is a balance between the use of technology and the contact and the nature (land and ecosystems in general). Currently the concept of alienation came back to discussion, particularly related to the social alienation between invidious. Although the "environmental" alienation is also very relevant in big cities or in case of displacement of people from their lands (speculation, land concentration, war).
 
-In this way, developing technological devices to works as a tool instead a total automation of certain activities is the focus of this watering system which follow the principles of autonomy, low-cost/high-tech, efficient use of natural research and technological literacy.
+In this way, developing technological devices to work as a tool instead of a total automation of certain activities is the focus of this watering system which follow the principles of autonomy, low-cost/high-tech, efficient use of natural research and technological literacy.
 
-Using a microcontroler to manage the watering, the device aims to maximize the use of alternative sensors and structures which can be built using material easily found in homes, offices and stores. This promotes the participatory process and open horizons for more opportunities in using free/open technology for enhance activities that most of the times isn't benefited by institutional incentives.
+Using a microcontroler to manage the watering, the device aims to maximize the use of alternative sensors and structures which can be built using material easily found in homes, offices and stores. This promotes the participatory process and open horizons for more opportunities in using free/open technology for enhance activities that most of the times isn't supported by institutional incentives.
 
 
 ## The system mechanic
