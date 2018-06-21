@@ -1,7 +1,7 @@
 
 ## The Concept
 
-To build a watering system based on the open and free knowledge, civil participation and autonomy is a challenging process when the focus is a balance between the use of technology and the contact and the nature (land and ecosystems in general). Currently the concept of alienation came back to discussion, particularly related to the social alienation between invidious. Although the "environmental" alienation is also very relevant in big cities, in case of displacement of people from the country sides (speculation, land concentration, war).
+To build an automated watering system based on the open and free knowledge, civil participation and autonomy is a challenging process when the focus is a balance between the use of technology and the contact and the nature (land and ecosystems in general). Currently the concept of alienation came back to discussion, particularly related to the social alienation between invidious. Although the "environmental" alienation is also very relevant in big cities, in case of displacement of people from the country sides (speculation, land concentration, war).
 
 In this way, developing technological devices to works as a tool instead a total automation of certain activities is the focus of this watering system which follow the principles of autonomy, low-cost/high-tech, efficient use of natural research and technological literacy.
 
