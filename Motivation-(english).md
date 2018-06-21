@@ -11,7 +11,8 @@ Using a microcontroler to manage the watering, the device aims to maximize the u
 ## The system mechanic
 
 Water is one of the most important natural research for sustain life and its availability is more and more limited. The increasingly events of shortage of water contrast with the inefficient use mainly by large scale industries and agriculture activities in big land properties. The shift in the use of water and other resources needs to be integrated to the shift in the production chain, otherwise this kind of action is actually only softening the impact without a real change.
-Thinking about the integrative approach of small-scale production and a efficient system, it was developed the watering device, an open-device that is easy to use and adapt to different size, spaces, watering techniques (dropping, sprinkler) and topography. The device is also is highly personalized and making a small changes is possible to adapt it accordingly to the water demand by specific plants and/or crops.
+
+This watering device was developed looking for an integrative approach of small-scale production and a efficient system. An open-device that is easy to use and adapt to different size, spaces, watering techniques (dropping, sprinkler) and topography. The device is also is highly personalized and through small changes is possible to adapt it accordingly to the water demand by specific plants and/or crops.
 
 The system is controlled based on the informations of the soil temperature and moisture. If the information received by the the system is below the previously defined threshold, the watering is activated, otherwise is interrupted.
 
