@@ -5,7 +5,7 @@ To build an automated watering system based on the open and free knowledge, civi
 
 In this way, developing technological devices to work as a tool instead of a total automation of certain activities is the focus of this watering system which follow the principles of autonomy, low-cost/high-tech, efficient use of natural research and technological literacy.
 
-Using a microcontroler to manage the watering, the device aims to maximize the use of alternative sensors and structures which can be built using material easily found in homes, offices and stores. This promotes the participatory process and open horizons for more opportunities in using free/open technology for enhance activities that most of the times isn't supported by institutional incentives.
+Using a microcontroler to manage the watering, the device aims to maximize the use of alternative sensors and structures which can be built using material easily found in homes, offices and stores. This promotes the participatory process and open horizons for more opportunities in using free/open technology for enhancing activities that most of the times isn't supported by institutional incentives.
 
 
 ## The system mechanic
