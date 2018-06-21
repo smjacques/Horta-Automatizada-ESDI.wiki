@@ -16,7 +16,7 @@ This watering device was developed looking for an integrative approach of small-
 
 The system is controlled based on the informations of the soil temperature and moisture. If the information received by the the system is below the previously defined threshold, the watering is activated, otherwise is interrupted.
 
-The original version is based on the soil moisture and temperature, but other sensors can be included as light sensor, air temperature and UV, etc. The next step of the project is to develop devices with different configurations to be available in the repository for public access.
+The original version is based on the soil moisture and temperature, but other sensors can be included as light sensor, air temperature and UV, etc. The next step of the project is to develop devices with different sensor and component configurations to be available in the repository for public access.
 
 ## Structures and Components
 
