@@ -25,7 +25,7 @@ The original version is based on the soil moisture and temperature, but other se
 resistors
 Wires
 1 - Real-Time Clock (RTC)
-1 - 5v Charger (soil panel...)
+1 - 5v Charger (solar panel...)
 PVC or other resistant structure to build the case.
 
 
